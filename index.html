@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bank System OOP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Bank System</h1>
+
+<section class="create">
+  <h2>Create Account</h2>
+  <form id="create-form">
+    <label>
+      Owner:
+      <input type="text" id="owner" required>
+    </label>
+
+    <label>
+      Type:
+      <select id="type">
+        <option value="savings">Savings</option>
+        <option value="checking">Checking</option>
+        <option value="credit">Credit Card</option>
+      </select>
+    </label>
+
+    <label>
+      Initial Balance:
+      <input type="number" id="balance" value="0">
+    </label>
+
+    <button type="submit">Create</button>
+  </form>
+</section>
+
+<section class="accounts">
+  <h2>Accounts</h2>
+  <div id="accounts-list"></div>
+</section>
+
+<section class="operations">
+  <h2>Operations</h2>
+
+  <label>
+    From:
+    <select id="from"></select>
+  </label>
+
+  <label>
+    To:
+    <select id="to"></select>
+  </label>
+
+  <label>
+    Amount:
+    <input type="number" id="amount" value="10">
+  </label>
+
+  <button id="deposit-btn">Deposit</button>
+  <button id="withdraw-btn">Withdraw</button>
+  <button id="transfer-btn">Transfer</button>
+</section>
+
+<section class="log">
+  <h2>Transaction Log</h2>
+  <div id="log"></div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

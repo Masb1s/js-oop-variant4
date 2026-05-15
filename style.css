@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: #e5e7eb;
+  padding: 20px;
+}
+
+h1, h2 {
+  color: #fbbf24;
+}
+
+section {
+  background: #1f2937;
+  padding: 16px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input, select, button {
+  margin-top: 4px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.account-card {
+  background: #111827;
+  padding: 10px;
+  border: 1px solid #374151;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+#log {
+  background: #020617;
+  padding: 10px;
+  border-radius: 6px;
+  min-height: 100px;
+}
